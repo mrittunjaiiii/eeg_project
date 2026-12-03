@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+PyWavelets
+scikit-learn
+mne
+streamlit
+matplotlib
+joblib
+h5py
+openpyxl
